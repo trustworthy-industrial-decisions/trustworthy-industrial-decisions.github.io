@@ -4,7 +4,7 @@ title: "Who Let the Monkey In?"
 description: "A blast-furnace story about a burnt monkey, and what it says about trusting AI. Trust is not something you check first. It comes last, once understanding, grounding and authority all hold."
 date: 2026-12-03 18:00:00 +0530
 author: "Dr. Sanjay K Prasad"
-tags: [understanding, grounding, grounded-reasoning, authority, trust, who-signs, governed-decision-layer, agentic-ai, accountability]
+tags: [understanding, grounding, authority, trust]
 excerpt_separator: <!--more-->
 ---
 
@@ -147,7 +147,7 @@ Understanding, grounding and authority are what warrant it, and each is a differ
 <rect x="30" y="200" width="700" height="8" rx="2" fill="var(--bg-subtle,#f6f7f9)" stroke="var(--border,#e3e6ea)"/>
 <text x="380" y="228" text-anchor="middle" font-size="11" font-style="italic" fill="var(--muted,#5b6472)">All three, or there is nothing to trust.</text>
 </svg>
-<figcaption style="font-size:0.82rem;color:var(--muted,#5b6472);text-align:center;margin-top:0.6rem;">Trust is not a fourth check. It is what understanding, grounding and authority add up to.</figcaption>
+<figcaption style="font-size:0.82rem;color:var(--muted,#5b6472);text-align:center;margin-top:0.6rem;">Trust is what understanding, grounding and authority add up to.</figcaption>
 </figure>
 
 The goal is not high trust. It is **calibrated** trust, where reliance matches reliability. Over-trust is as dangerous as under-trust. Volume I opened on exactly this point: a confident wrong answer costs more than an honest refusal. And how much each condition must establish depends on what it costs to be wrong.
