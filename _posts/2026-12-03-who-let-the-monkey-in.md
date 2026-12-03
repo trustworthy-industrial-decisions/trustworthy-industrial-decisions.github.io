@@ -4,7 +4,7 @@ title: "Who Let the Monkey In?"
 description: "A blast-furnace story about a burnt monkey, and what it says about trusting AI. Trust is not something you check first. It comes last, once understanding, grounding and authority all hold."
 date: 2026-12-03 18:00:00 +0530
 author: "Dr. Sanjay K Prasad"
-tags: [understanding, grounding, authority, trust, who-signs, governed-decision-layer, agentic-ai, accountability]
+tags: [understanding, grounding, grounded-reasoning, authority, trust, who-signs, governed-decision-layer, agentic-ai, accountability]
 excerpt_separator: <!--more-->
 ---
 

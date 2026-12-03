@@ -73,6 +73,7 @@ show_excerpts: true
 header_pages:
   - about.markdown
   - volume-i.markdown
+  - volume-ii.markdown
   - terms.markdown
 
 # Exclude from processing
