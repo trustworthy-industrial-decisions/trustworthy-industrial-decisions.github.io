@@ -16,10 +16,10 @@ This page is a hand-curated compilation of the articles that belong to Volume II
 1. **[Who Let the Monkey In?]({{ "/articles/2026/12/03/who-let-the-monkey-in/" | relative_url }})**  
    The opening: a blast-furnace story about a burnt monkey, and why trust comes last, once understanding, grounding and authority all hold.
 
-2. **Understanding** — *coming next*  
+2. **[A Message Delivered Is Not a Message Understood]({{ "/articles/2026/12/07/a-message-delivered-is-not-a-message-understood/" | relative_url }})**  
    Why a message delivered is not a message understood, and what it takes for meaning and intent to survive a handover between people, agents and tools.
 
-3. **Grounding** — *upcoming*  
+3. **Grounding** — *coming next*  
    What an output has to rest on before anyone relies on it, and why "true in general" is not the same as "true here".
 
 4. **Authority** — *upcoming*  
