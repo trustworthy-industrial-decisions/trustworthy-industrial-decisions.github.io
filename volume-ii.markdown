@@ -19,9 +19,9 @@ This page is a hand-curated compilation of the articles that belong to Volume II
 2. **[A Message Delivered Is Not a Message Understood]({{ "/articles/2026/12/07/a-message-delivered-is-not-a-message-understood/" | relative_url }})**  
    Why a message delivered is not a message understood, and what it takes for meaning and intent to survive a handover between people, agents and tools.
 
-3. **Grounding** — *coming next*  
+3. **[The Map Was Not the Mine]({{ "/articles/2026/12/18/the-map-was-not-the-mine/" | relative_url }})**  
    What an output has to rest on before anyone relies on it, and why "true in general" is not the same as "true here".
 
-4. **Authority** — *upcoming*  
+4. **Authority** — *coming next*  
    Why authority should be earned, not configured, and how agents can work inside the system of delegation industry already trusts.
 {: .volume-toc}
